@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SureNest Referral & Bonus Link System | Sowing Trust, Growing Wealth</title>
+<meta name="description" content="SureNest Private Limited referral link system. Apna personal referral code banao, link share karo, deal close hone par NEST loyalty points pao.">
+<style>
+:root{--green:#0b3d2e;--green2:#0e5138;--gold:#c9a227;--gold2:#e6c65a;--bg:#f7f5ef;--ink:#1c2420;--muted:#5b6a62;--card:#fff;--line:#e3ddcf}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+header{background:linear-gradient(160deg,var(--green),var(--green2));color:#fff;padding:28px 18px 34px;text-align:center}
+header img{width:74px;height:74px;object-fit:contain;background:#fff;border-radius:16px;padding:6px}
+header h1{font-size:1.55rem;margin-top:12px;letter-spacing:.2px}
+header .tag{color:var(--gold2);font-style:italic;margin-top:4px}
+header p.sub{opacity:.88;font-size:.95rem;margin-top:10px;max-width:560px;margin-left:auto;margin-right:auto}
+main{max-width:760px;margin:0 auto;padding:18px 14px 40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 18px;margin-top:18px;box-shadow:0 2px 10px rgba(11,61,46,.06)}
+.card h2{color:var(--green);font-size:1.15rem;margin-bottom:6px}
+.card h2 .step{display:inline-block;background:var(--gold);color:#fff;border-radius:50%;width:26px;height:26px;line-height:26px;text-align:center;font-size:.9rem;margin-right:8px;vertical-align:2px}
+.card p{color:var(--muted);font-size:.94rem}
+label{display:block;font-size:.85rem;font-weight:600;margin:14px 0 5px;color:var(--green)}
+input,select,textarea{width:100%;padding:12px;border:1.5px solid var(--line);border-radius:10px;font-size:1rem;background:#fff}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);border-color:var(--gold)}
+.btn{display:block;width:100%;padding:14px;border:none;border-radius:12px;font-size:1.02rem;font-weight:700;cursor:pointer;margin-top:16px;text-align:center;text-decoration:none}
+.btn-gold{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#231a00}
+.btn-green{background:var(--green);color:#fff}
+.btn-wa{background:#25d366;color:#06351a}
+.btn-ghost{background:#fff;color:var(--green);border:1.5px solid var(--green)}
+.result{display:none;margin-top:16px;background:#f2f7f3;border:1px dashed var(--green2);border-radius:12px;padding:14px;word-break:break-all}
+.result .code{font-size:1.25rem;font-weight:800;color:var(--green);letter-spacing:1px}
+.result a{color:var(--green2);font-weight:600}
+.refbanner{display:none;background:var(--green);color:#fff;border-radius:14px;padding:16px 18px;margin-top:18px;text-align:center}
+.refbanner b{color:var(--gold2);letter-spacing:1px}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:.94rem}
+th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left}
+th{background:#f2f7f3;color:var(--green)}
+td:last-child,th:last-child{text-align:right;font-weight:700;color:var(--green)}
+ol.how{margin:10px 0 0 20px;color:var(--muted);font-size:.94rem}
+ol.how li{margin-bottom:8px}
+ol.how b{color:var(--ink)}
+.terms{font-size:.85rem;color:var(--muted)}
+.terms li{margin:0 0 6px 18px}
+.stats{display:flex;gap:10px;margin-top:14px}
+.stat{flex:1;background:#f2f7f3;border-radius:12px;padding:12px;text-align:center}
+.stat .n{font-size:1.4rem;font-weight:800;color:var(--green)}
+.stat .l{font-size:.78rem;color:var(--muted)}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:10px 18px 34px}
+footer a{color:var(--green2);font-weight:600}
+.small{font-size:.82rem;color:var(--muted);margin-top:8px}
+</style>
+</head>
+<body>
+<header>
+<img src="https://surenest.in/surenest-logo.webp" alt="SureNest logo">
+<h1>SureNest Referral &amp; Bonus Link System</h1>
+<div class="tag">Sowing Trust, Growing Wealth</div>
+<p class="sub">Apna personal referral link banao, doston aur clients ko bhejo. Aapke link se aayi lead par deal close hui to aapko milenge <b>NEST loyalty points</b>.</p>
+</header>
+<main>
+
+<div class="refbanner" id="refBanner">Aap referral link se aaye hain. Aapka referral code: <b id="refCodeShown"></b><br><span style="font-size:.88rem;opacity:.9">Neeche form bhar dijiye, hamari team aapse contact kar legi.</span></div>
+
+<section class="card" id="makeLink">
+<h2><span class="step">1</span>Apna referral link banao</h2>
+<p>Naam aur mobile number dalo, aapka personal code aur link turant ban jayega. Yehi link WhatsApp par share karo.</p>
+<label for="pName">Aapka naam</label>
+<input id="pName" type="text" placeholder="Jaise: Ramesh Kumar" autocomplete="name">
+<label for="pPhone">Mobile number (10 digit)</label>
+<input id="pPhone" type="tel" inputmode="numeric" maxlength="10" placeholder="98XXXXXXXX" autocomplete="tel">
+<label for="pCampaign">Campaign naam (optional)</label>
+<input id="pCampaign" type="text" placeholder="Jaise: diwali, dost, dealer">
+<button class="btn btn-gold" id="genBtn" type="button">Mera referral link banao</button>
+<div class="result" id="genResult">
+<div>Aapka code: <span class="code" id="genCode"></span></div>
+<div style="margin-top:8px">Aapka link:<br><a id="genLink" href="#" target="_blank" rel="noopener"></a></div>
+<button class="btn btn-ghost" id="copyBtn" type="button">Link copy karo</button>
+<a class="btn btn-wa" id="shareBtn" href="#" target="_blank" rel="noopener">WhatsApp par share karo</a>
+<p class="small" id="copyMsg"></p>
+</div>
+</section>
+
+<section class="card">
+<h2><span class="step">2</span>Bonus slab — NEST loyalty points</h2>
+<p>Deal close hone par referral dene wale ko property value ke hisaab se NEST points milte hain. Hisaab simple hai: <b>₹1 lakh property value = 100 NEST</b>.</p>
+<table>
+<tr><th>Property value</th><th>NEST points</th></tr>
+<tr><td>₹10 lakh</td><td>1,000 NEST</td></tr>
+<tr><td>₹50 lakh</td><td>5,000 NEST</td></tr>
+<tr><td>₹1 crore</td><td>10,000 NEST</td></tr>
+<tr><td>₹3 crore</td><td>30,000 NEST</td></tr>
+</table>
+<p class="small">Points ka istemal aage chal kar SureNest ki services par discount / fayde ke roop me hoga, company ke niyamon ke hisaab se. Ye cash nahi hai.</p>
+</section>
+
+<section class="card" id="leadForm">
+<h2><span class="step">3</span>Apni requirement batao</h2>
+<p>Plot, flat, commercial ya lease — jo chahiye bata dijiye. Form WhatsApp par SureNest team ko jayega, referral code ke saath, taaki pata chale aap kis ke link se aaye.</p>
+<label for="lName">Naam</label>
+<input id="lName" type="text" placeholder="Aapka naam">
+<label for="lPhone">Mobile number</label>
+<input id="lPhone" type="tel" inputmode="numeric" maxlength="10" placeholder="10 digit mobile">
+<label for="lWant">Kya chahiye</label>
+<select id="lWant">
+<option>Residential plot</option><option>Flat / builder floor</option><option>Commercial plot / shop</option><option>Industrial plot</option><option>Agriculture land</option><option>Lease par jagah</option><option>Kuch aur</option>
+</select>
+<label for="lBudget">Budget range</label>
+<select id="lBudget">
+<option>₹25 lakh tak</option><option>₹25–50 lakh</option><option>₹50 lakh – ₹1 crore</option><option>₹1–2 crore</option><option>₹2 crore se upar</option><option>Lease: mahina rent bataunga</option>
+</select>
+<label for="lArea">Area / sector</label>
+<input id="lArea" type="text" placeholder="Jaise: Rewari Sector 19, Dharuhera, Gurugram">
+<label for="lSize">Size (gaj / sq ft)</label>
+<input id="lSize" type="text" placeholder="Jaise: 200 gaj">
+<label for="lTime">Kab lena hai</label>
+<select id="lTime">
+<option>Turant / is mahine</option><option>1–3 mahine me</option><option>3–6 mahine me</option><option>Abhi sirf jaankari chahiye</option>
+</select>
+<button class="btn btn-green" id="sendBtn" type="button">WhatsApp par requirement bhejo</button>
+<p class="small" id="formMsg"></p>
+</section>
+
+<section class="card">
+<h2>System kaise kaam karta hai (tracking)</h2>
+<ol class="how">
+<li><b>Personal code:</b> Har client/partner ka apna code banta hai, jaise <b>SN-RAMESH-4821</b>. Code naam + mobile number se banta hai, isliye har baar wahi code banta hai.</li>
+<li><b>Link me code:</b> Link ke aakhir me <b>?ref=CODE</b> lagta hai. Jo bhi is link ko kholta hai, page use code pehchan leta hai aur upar dikha deta hai.</li>
+<li><b>Campaign naam:</b> Link me <b>&amp;camp=naam</b> bhi lag sakta hai, taaki pata chale lead kis campaign se aayi — jaise diwali, dealer, dost.</li>
+<li><b>Click ginna (demo):</b> Is page par link khulne ki ginti is phone/browser me save hoti hai (neeche demo counter). Asli system me ye ginti company ke server par hogi.</li>
+<li><b>Lead record:</b> Form bhejte hi referral code WhatsApp message me shamil ho jata hai. Team CRM me lead ke saath code likh leti hai.</li>
+<li><b>Bonus:</b> Usi lead ki deal close hone par code wale ko slab ke hisaab se NEST points milte hain.</li>
+</ol>
+<div class="stats">
+<div class="stat"><div class="n" id="statClicks">0</div><div class="l">Is browser me link khula (demo)</div></div>
+<div class="stat"><div class="n" id="statCodes">0</div><div class="l">Is browser me bane code (demo)</div></div>
+<div class="stat"><div class="n" id="statLeads">0</div><div class="l">Is browser se bheji lead (demo)</div></div>
+</div>
+<p class="small">Demo note: abhi koi backend/server nahi hai. Counter sirf is device par hai. Asli tracking ke liye aage company ka server/CRM jodna hoga.</p>
+</section>
+
+<section class="card">
+<h2>Terms — saaf shabdon me</h2>
+<ul class="terms">
+<li>NEST sirf <b>loyalty points</b> hain. Ye cash, share, coin ya investment nahi hai. Isme paisa lagana nahi padta aur ye koi khel/jua nahi hai.</li>
+<li>Points tabhi milenge jab referral se aayi lead ki deal sach me close hogi aur company use confirm karegi.</li>
+<li>Points ka fayda, value aur istemal company ke niyamon par nirbhar hai; company niyam badal sakti hai.</li>
+<li>Koi guarantee nahi hai ki har lead par deal hogi ya points milenge.</li>
+<li>Final reward system legal advice ke baad hi lagu hoga. Abhi ye system demo/launch taiyaari ke liye hai.</li>
+<li>Galat jaankari, khud ko hi referral karna, ya farzi lead par points nahi milenge.</li>
+</ul>
+</section>
+
+</main>
+<footer>
+<b>SureNest Private Limited</b> · Sowing Trust, Growing Wealth<br>
+WhatsApp: <a href="https://wa.me/919802023536">98020 23536</a> · Website: <a href="https://surenest.in">surenest.in</a>
+</footer>
+
+<script>
+(function(){
+"use strict";
+var WA="919802023536";
+var BASE=location.origin+location.pathname;
+function $(id){return document.getElementById(id)}
+function bump(key){try{var v=parseInt(localStorage.getItem(key)||"0",10)+1;localStorage.setItem(key,String(v));return v}catch(e){return 0}}
+function getv(key){try{return parseInt(localStorage.getItem(key)||"0",10)}catch(e){return 0}}
+function refreshStats(){$("statClicks").textContent=getv("sn_ref_clicks");$("statCodes").textContent=getv("sn_ref_codes");$("statLeads").textContent=getv("sn_ref_leads")}
+
+// Referral code from URL
+var params=new URLSearchParams(location.search);
+var ref=(params.get("ref")||"").toUpperCase().replace(/[^A-Z0-9\-]/g,"");
+var camp=(params.get("camp")||"").toLowerCase().replace(/[^a-z0-9\-]/g,"");
+if(ref){
+  $("refBanner").style.display="block";
+  $("refCodeShown").textContent=ref+(camp?"  ·  campaign: "+camp:"");
+  bump("sn_ref_clicks");
+  try{localStorage.setItem("sn_ref_last",ref)}catch(e){}
+}
+refreshStats();
+
+// Code banana: naam + phone se pakka (deterministic) code
+function makeCode(name,phone){
+  var first=(name.trim().split(/\s+/)[0]||"").toUpperCase().replace(/[^A-Z]/g,"").slice(0,8)||"CLIENT";
+  var seed=name.trim().toLowerCase()+"|"+phone, h=0;
+  for(var i=0;i<seed.length;i++){h=((h<<5)-h+seed.charCodeAt(i))|0}
+  var num=String(Math.abs(h)%9000+1000);
+  return "SN-"+first+"-"+num;
+}
+var currentLink="";
+$("genBtn").addEventListener("click",function(){
+  var name=$("pName").value.trim(), phone=$("pPhone").value.replace(/\D/g,"");
+  if(name.length<2){alert("Apna naam likhiye");return}
+  if(phone.length!==10){alert("10 digit ka mobile number likhiye");return}
+  var code=makeCode(name,phone);
+  var c=$("pCampaign").value.trim().toLowerCase().replace(/[^a-z0-9\-]/g,"");
+  currentLink=BASE+"?ref="+encodeURIComponent(code)+(c?"&camp="+encodeURIComponent(c):"");
+  $("genCode").textContent=code;
+  var a=$("genLink");a.href=currentLink;a.textContent=currentLink;
+  $("shareBtn").href="https://wa.me/?text="+encodeURIComponent("Namaste! Property lene/bechne ke liye SureNest Private Limited se judiye. Mera referral link: "+currentLink+" — form bhar dijiye, team aapse contact kar legi. (Code: "+code+")");
+  $("genResult").style.display="block";
+  $("copyMsg").textContent="";
+  bump("sn_ref_codes");refreshStats();
+});
+$("copyBtn").addEventListener("click",function(){
+  if(!currentLink)return;
+  function done(){$("copyMsg").textContent="Link copy ho gaya. Ab WhatsApp par paste karke bhej dijiye."}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(currentLink).then(done,function(){fallback()})}else{fallback()}
+  function fallback(){var t=document.createElement("textarea");t.value=currentLink;document.body.appendChild(t);t.select();try{document.execCommand("copy");done()}catch(e){$("copyMsg").textContent="Copy nahi hua, link ko dabakar rakho aur copy karo."}document.body.removeChild(t)}
+});
+
+// Lead form -> WhatsApp
+$("sendBtn").addEventListener("click",function(){
+  var name=$("lName").value.trim(), phone=$("lPhone").value.replace(/\D/g,"");
+  if(name.length<2){$("formMsg").textContent="Apna naam likhiye.";return}
+  if(phone.length!==10){$("formMsg").textContent="10 digit ka mobile number likhiye.";return}
+  var savedRef=ref; try{if(!savedRef)savedRef=localStorage.getItem("sn_ref_last")||""}catch(e){}
+  var lines=[
+    "Namaste, SureNest Referral page se requirement bhej raha/rahi hoon.",
+    "Naam: "+name,
+    "Mobile: "+phone,
+    "Kya chahiye: "+$("lWant").value,
+    "Budget: "+$("lBudget").value,
+    "Area/Sector: "+($("lArea").value.trim()||"-"),
+    "Size: "+($("lSize").value.trim()||"-"),
+    "Kab lena hai: "+$("lTime").value,
+    "Referral code: "+(savedRef||"DIRECT"),
+    camp?("Campaign: "+camp):null
+  ].filter(Boolean);
+  bump("sn_ref_leads");refreshStats();
+  $("formMsg").textContent="WhatsApp khul raha hai, wahan Send daba dijiye.";
+  window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(lines.join("\n")),"_blank");
+});
+})();
+</script>
+</body>
+</html>
